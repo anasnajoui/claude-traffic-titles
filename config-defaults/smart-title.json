@@ -1,0 +1,11 @@
+{
+  "enabled": true,
+  "model": "claude-haiku-4-5-20251001",
+  "baseURL": "http://127.0.0.1:8317/v1",
+  "apiKey": "sk-dummy",
+  "updateThreshold": 3,
+  "maxRecentTurns": 8,
+  "maxTitleWords": 6,
+  "writeSummaryRecord": true,
+  "debug": false
+}

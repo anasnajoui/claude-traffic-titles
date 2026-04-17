@@ -1,0 +1,29 @@
+{
+  "enabled": true,
+  "prefix": "OMC",
+  "separator": "⋮",
+  "fallback": "New session",
+  "maxLen": 40,
+  "badges": {
+    "idle": "🟢",
+    "busy": "🟡",
+    "error": "🔴"
+  },
+  "spinner": {
+    "enabled": true,
+    "frames": "⠋,⠙,⠹,⠸,⠼,⠴,⠦,⠧,⠇,⠏",
+    "intervalMs": 90
+  },
+  "alerts": {
+    "error": {
+      "sound": "/System/Library/Sounds/Bottle.aiff",
+      "notify": true,
+      "notifyTitle": "Claude Code",
+      "notifyMessage": "Something errored"
+    },
+    "idle": {
+      "sound": null,
+      "notify": false
+    }
+  }
+}

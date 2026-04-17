@@ -1,0 +1,10 @@
+{
+  "name": "claude-traffic-titles",
+  "description": "Smart auto-named Claude Code sessions + traffic-light terminal title bar (🟡 working / 🟢 your turn / 🔴 error) with animated spinner, error detection, and audio/desktop alerts.",
+  "version": "0.1.0",
+  "author": {
+    "name": "anasnajoui"
+  },
+  "homepage": "https://github.com/anasnajoui/claude-traffic-titles",
+  "keywords": ["claude-code", "hooks", "title-bar", "traffic-light", "session-titles", "smart-title"]
+}
